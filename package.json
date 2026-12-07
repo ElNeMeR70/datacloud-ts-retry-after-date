@@ -1,0 +1,9 @@
+{
+  "name": "@elnemer/datacloud-ts-retry-after-date",
+  "version": "1.0.0",
+  "description": "Parses both delta-seconds and HTTP-date `Retry-After` headers into milliseconds.",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
